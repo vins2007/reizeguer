@@ -1,0 +1,77 @@
+# import random
+# jugador1 = random.randint(60, 190)
+# jugador2 = random.randint(60, 190)
+# jugador3 = random.randint(60, 190)
+# print("Jugador 1 golpeó:", jugador1, "metros")
+# print("Jugador 2 golpeó:", jugador2, "metros")
+# print("Jugador 3 golpeó:", jugador3, "metros")
+# if jugador1 > jugador2 and jugador1 > jugador3:
+#     print("El golpe más fuerte fue del Jugador 1 con", jugador1, "metros")
+# elif jugador2 > jugador1 and jugador2 > jugador3:
+#     print("El golpe más fuerte fue del Jugador 2 con", jugador2, "metros")
+# elif jugador3 > jugador1 and jugador3 > jugador2:
+#     print("El golpe más fuerte fue del Jugador 3 con", jugador3, "metros")
+# else:
+#     print("Hay empate en el golpe más fuerte")
+
+
+# import random
+# dado = random.randint(1,6)
+# dado1 = random.randint(1,6)
+# print(f"El dado dio {dado} y el segundo dado dio {dado1}")
+# if dado == dado1:
+#     print("usted se va a la carcel")
+# elif dado > dado1:
+#     print("el primer dado es mayor, prosiga")
+# else:
+#     print("el segundo dado es mayor, prosiga")
+
+# import random
+
+# posicion = 0
+# turnos = 0
+
+# while posicion < 50:
+#     dado = random.randint(1,6)
+#     dado1 = random.randint(1,6)
+
+#     print("salio", dado, "y", dado1)
+
+#     posicion = posicion + dado + dado1
+#     turnos = turnos + 1
+
+#     print("vas en", posicion)
+
+# print("llegaste a la meta")
+# print("usaste", turnos, "turnos")
+
+
+# import random
+
+# j1 = input("Jugador 1: ")
+# j2 = input("Jugador 2: ")
+
+# hp1 = 100
+# hp2 = 100
+
+# while hp1 > 0 and hp2 > 0:
+#     golpe1 = random.randint(7,18)
+#     hp2 = hp2 - golpe1
+#     print(j1, "ha golpeado a", j2)
+#     print(j2, "tiene", hp2, "de vida")
+
+#     if hp2 <= 0:
+#         break
+
+#     golpe2 = random.randint(7,18)
+#     hp1 = hp1 - golpe2
+#     print(j2, "ha golpeado a", j1)
+#     print(j1, "tiene", hp1, "de vida")
+
+# if hp1 > 0:
+#     print("gano", j1)
+# else:
+#     print("gano", j2)
+
+
+
